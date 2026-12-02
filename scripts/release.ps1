@@ -1,7 +1,7 @@
 ﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
-  Run unit tests, then package PvP Bracket 10-14 with BigWigs release.sh (CurseForge uploads via GitHub tag webhook).
+  Run unit tests, then package PvP Brackets 10-14 with BigWigs release.sh (CurseForge uploads via GitHub tag webhook).
 
 .PARAMETER DryRun
   Skip GitHub release, tag and push (passes -d to release.sh).

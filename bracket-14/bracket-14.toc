@@ -1,6 +1,6 @@
 ## Interface: 16001
-## Title: PvP Bracket 10-14
-## Notes: PvP Bracket module for levels 10-14: gear, to-do and shopping planning.
+## Title: PvP Brackets 10-14
+## Notes: PvP Brackets module for levels 10-14: gear, to-do and shopping planning.
 ## Author: GauteR
 ## Version: @project-version@
 ## DefaultState: enabled

@@ -1,4 +1,4 @@
--- Feature flag and settings for the PvP Bracket 10-14 module (WoW Forever).
+-- Feature flag and settings for the PvP Brackets 10-14 module (WoW Forever).
 Bracket14 = Bracket14 or {}
 
 Bracket14.Config = {

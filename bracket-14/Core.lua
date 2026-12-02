@@ -3,7 +3,7 @@ Bracket14 = Bracket14 or {}
 
 local function Print(message)
   if DEFAULT_CHAT_FRAME then
-    local prefix = (Bracket14.L and Bracket14.L.CHAT_PREFIX) or "PvP Bracket: "
+    local prefix = (Bracket14.L and Bracket14.L.CHAT_PREFIX) or "PvP Brackets: "
     DEFAULT_CHAT_FRAME:AddMessage(prefix .. message)
   end
 end

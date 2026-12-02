@@ -1,4 +1,4 @@
--- Pure Lua tests for the PvP Bracket 10-14 module.
+-- Pure Lua tests for the PvP Brackets 10-14 module.
 -- Run: lua tests/test_segment.lua
 
 local root = arg[0]:match("^(.*)[/\\]") or "."

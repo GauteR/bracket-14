@@ -1,5 +1,5 @@
 <!--
-  CurseForge project description for PvP Bracket 10-14.
+  CurseForge project description for PvP Brackets 10-14.
 
   How to use:
   1. Copy everything below the horizontal rule.
@@ -9,13 +9,13 @@
 
 ---
 
-# PvP Bracket 10-14
+# PvP Brackets 10-14
 
-Level **10-14** module of **PvP Bracket** for **World of Warcraft: Forever**.
+Level **10-14** module of **PvP Brackets** for **World of Warcraft: Forever**.
 
-PvP Bracket helps you plan your PvP career one level segment at a time: choose gear, then get a to-do and shopping list based on your character, racials and talents. This module covers levels 10-14.
+PvP Brackets helps you plan your PvP career one level segment at a time: choose gear, then get a to-do and shopping list based on your character, racials and talents. This module covers levels 10-14.
 
-**Requires the PvP Bracket core addon (`bracket-core`).**
+**Requires the PvP Brackets core addon (`bracket-core`).**
 
 ## Status
 
