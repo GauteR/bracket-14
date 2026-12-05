@@ -11,3 +11,4 @@ Config.lua
 Locale/enUS.lua
 Data/Segment.lua
 Core.lua
+UI/CharacterView.lua
