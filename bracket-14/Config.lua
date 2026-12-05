@@ -8,7 +8,7 @@ Bracket14.Config = {
   UI_ENABLED = true,
   ADDON_NAME = "bracket-14",
   -- Shown in status output when TOC ## Version: @project-version@ is not packaged yet.
-  VERSION = "0.1.0",
+  VERSION = "0.1.0-alpha",
   -- Level range covered by this module (inclusive).
   MIN_LEVEL = 10,
   MAX_LEVEL = 14,
