@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Character-screen style window with a context bar (faction crest, bracket, race and class; the bracket shown follows the choice) (`/bracket14`, also opened by `/bracket window`): planned gear in the equipment slots around the player model with item-quality borders, a tab with stats summed from the planned gear (attributes, weapons, modifiers, defense, resistances), and a planner tab (gear, to-do, shopping). Built with the bracket-core UI library; needs the matching bracket-core release. Flag `Config.UI_ENABLED`.
+
 ### Changed
 - Registers through `BracketCore:RegisterModule`; requires the matching bracket-core release.
 - Segment title now comes from `Locale/enUS.lua`; unused locale strings removed.
