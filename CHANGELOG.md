@@ -13,3 +13,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Registers through `BracketCore:RegisterModule`; requires the matching bracket-core release.
 - Segment title now comes from `Locale/enUS.lua`; unused locale strings removed.
+
+## [0.1.0-alpha] - 2026-12-05
+
+### Added
+
+- character-screen view for the planned gear (#3)
+
+### Changed
+
+- Update Config.lua
+- add IconTexture to the TOC (#2)
+- register through BracketCore:RegisterModule (#1)
+- license under all rights reserved
+- rename display name to PvP Brackets
+- scaffold bracket-14
