@@ -4,6 +4,7 @@
 ## Author: GauteR
 ## Version: @project-version@
 ## DefaultState: enabled
+## IconTexture: Interface\Icons\INV_Misc_Note_01
 ## Dependencies: bracket-core
 
 Config.lua
